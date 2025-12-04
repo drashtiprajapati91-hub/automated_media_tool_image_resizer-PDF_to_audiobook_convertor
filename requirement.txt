@@ -1,0 +1,12 @@
+pillow>=9.0.0
+PyPDF2>=3.0.0
+gTTS>=2.3.0
+pydub>=0.25.1
+
+required packages:
+pip install pydub
+pip install pillow
+pip install PyPDF2
+pip install gTTS
+
+#and install ffmpeg on your system and make sure it's in PATH
